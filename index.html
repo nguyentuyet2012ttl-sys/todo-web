@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<title>Quản lý công việc</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sky">
+
+<div class="sun"></div>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+<div class="balloon">
+<div class="balloon-top"></div>
+<div class="balloon-basket"></div>
+</div>
+
+</div>
+
+
+<div class="container">
+
+<h1>Quản lý công việc</h1>
+
+<div class="input-area">
+
+<input id="taskInput" type="text" placeholder="Nhập công việc">
+
+<input id="dateInput" type="date">
+
+<button onclick="addTask()">+</button>
+
+</div>
+
+<div class="stats">
+
+<p id="total">Tổng công việc: 0</p>
+
+<p id="done">Đã hoàn thành: 0</p>
+
+<p id="percent">Tiến độ: 0%</p>
+
+<div class="progress-bar">
+<div id="progress"></div>
+</div>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
